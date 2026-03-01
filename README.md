@@ -49,5 +49,4 @@ A multi-tab NLP web application built with **Gradio** demonstrating core Natural
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/NickoBeast1/MULTITASK-NLP.git
